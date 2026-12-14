@@ -90,7 +90,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Hellige Museum · Malmö</span>
+      <span class="footer-copy">© 2026 Hellige Museum, Malmö</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/hellige" target="_blank" rel="noopener noreferrer" aria-label="Hellige on GitHub">
         ${GH_ICON} temidayoxyz/hellige
       </a>
