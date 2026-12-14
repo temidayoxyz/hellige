@@ -3,7 +3,7 @@
   --surface: #FCFAF4;
   --ink: #121110;
   --ink-soft: #4E4B44;
-  --ink-mute: #8C887C;
+  --ink-mute: #716D64;
   --cobalt: #2E4FB0;
   --cobalt-deep: #233D8F;
   --rule: #D6D1C4;
@@ -572,6 +572,9 @@ ul { list-style: none; }
   opacity: 0.7;
 }
 
+.archive-card--cobalt .archive-year,
+.archive-card--cobalt .archive-meta { opacity: 1; }
+
 /* ── Building ── */
 
 .building-grid {
@@ -755,7 +758,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #6E6A60;
+  color: #817D75;
 }
 
 .gh-link {
